@@ -1,0 +1,12 @@
+{
+  "name": "miitube",
+  "version": "1.0.0",
+  "description": "lets make something without usinf=g ai in the ai era for hard core revision of backend",
+  "license": "ISC",
+  "author": "Aditya Shrivastava",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
